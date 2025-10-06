@@ -299,15 +299,3 @@ git push heroku api:main
 ## 📄 Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para detalhes.
-
-## 👨‍💻 Autor
-
-[Seu Nome] - [seu.email@exemplo.com]
-
-## 🙏 Agradecimentos
-
-- Streamlit por um framework incrível para dashboards
-- Plotly por visualizações interativas
-- Scikit-learn pela biblioteca de ML
-- Pandas pela manipulação de dados
-
